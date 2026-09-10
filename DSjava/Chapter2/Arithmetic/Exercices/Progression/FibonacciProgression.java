@@ -1,4 +1,4 @@
-package Aprendizado.DSjava.Chapter2.Arithmetic;
+package Aprendizado.DSjava.Chapter2.Arithmetic.Exercices.Progression;
 
 public class FibonacciProgression extends Progression {
     long prev;

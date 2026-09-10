@@ -1,4 +1,4 @@
-package Aprendizado.DSjava.Chapter2.Arithmetic;
+package Aprendizado.DSjava.Chapter2.Arithmetic.Exercices.Progression;
 
 import java.util.ArrayList;
 

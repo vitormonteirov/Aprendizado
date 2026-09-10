@@ -1,7 +1,7 @@
 package Aprendizado.DSjava.Chapter2.Arithmetic.Exercices;
 
-import Aprendizado.DSjava.Chapter2.Arithmetic.FibonacciProgression;
-import Aprendizado.DSjava.Chapter2.Arithmetic.Progression;
+import Aprendizado.DSjava.Chapter2.Arithmetic.Exercices.Progression.FibonacciProgression;
+import Aprendizado.DSjava.Chapter2.Arithmetic.Exercices.Progression.Progression;
 
 public class R28 {
     public static void main(String[] args) {

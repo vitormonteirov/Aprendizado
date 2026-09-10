@@ -1,4 +1,4 @@
-package Aprendizado.DSjava.Chapter2.Arithmetic;
+package Aprendizado.DSjava.Chapter2.Arithmetic.Exercices.Progression;
 
 public class ArithProgression extends Progression {
     protected long inc;
