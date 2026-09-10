@@ -16,7 +16,7 @@ public class R214 {
                 qntVogais++;
             }
         }
-            System.out.println(qntVogais);
+            System.out.println("A quantidade de vogais é: " + qntVogais);
         }
     }
 
